@@ -712,3 +712,27 @@ button { font: inherit; color: inherit; background: none; border: none; padding:
 @media (prefers-reduced-motion: reduce) {
   .logo-3d-slab, .logo-3d-shadow { animation: none !important; }
 }
+
+
+/* ============ PROJECT CARDS: LOGO ONLY ============ */
+.project-logo-stage {
+  width: 100%; height: 100%;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px;
+  background: radial-gradient(ellipse at 50% 85%, #EFEFEF 0%, #F8F8F8 60%, #FFFFFF 100%);
+  border-radius: 2px;
+}
+.project-logo {
+  width: min(46%, 190px); height: auto; aspect-ratio: 1 / 1;
+  object-fit: contain; border-radius: 22px;
+  filter: drop-shadow(0 18px 22px rgba(0,0,0,0.14));
+  transition: transform .5s cubic-bezier(.2,.8,.2,1), filter .5s ease;
+}
+.project-media:hover .project-logo { transform: translateY(-8px) scale(1.04); filter: drop-shadow(0 26px 30px rgba(0,0,0,0.18)); }
+.project-logo-name {
+  font-family: var(--font-display); font-size: 11px; font-weight: 800;
+  letter-spacing: .22em; color: #111;
+}
+@media (max-width: 680px) {
+  .project-logo { width: min(52%, 150px); border-radius: 18px; }
+  .project-logo-name { font-size: 10px; }
+}
