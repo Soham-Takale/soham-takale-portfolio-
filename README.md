@@ -24,7 +24,8 @@ This portfolio presents Soham's work, skills, and the TeamAlum projects he build
 
 - HTML, CSS, and a small amount of JavaScript
 - No frameworks, no build step
-- Responsive layout for mobile and desktop
+- Self-hosted SamsungOne and SamsungSharpSans typography (no external font requests)
+- Responsive layout for mobile and desktop, verified at 1920, 1600, 1366, 1024, 768, and 390 px
 - SEO meta tags, Open Graph/Twitter cards, JSON-LD schema, `robots.txt`, and `sitemap.xml`
 - A small red pixel-robot showcase (CSS animation)
 
@@ -39,7 +40,13 @@ This portfolio presents Soham's work, skills, and the TeamAlum projects he build
 ├── sitemap.xml
 └── assets/
     ├── favicon.svg
-    └── og-cover.svg
+    ├── og-cover.svg
+    ├── fonts/          (self-hosted Samsung fonts)
+    │   ├── SamsungOne-400.woff2
+    │   ├── SamsungOne-700.woff2
+    │   ├── SamsungSharpSansBd.woff2
+    │   └── SamsungSSBody-*.woff2
+    └── logo-*.png      (TeamAlum project logos)
 ```
 
 ## Run locally
