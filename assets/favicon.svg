@@ -1,9 +1,9 @@
 ﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
   <defs>
     <style>
-      .bg{fill:#59432F}
-      .fg{fill:#F1E6D5}
-      .ac{fill:#e14b3a}
+      .bg{fill:#000000}
+      .fg{fill:#FFFFFF}
+      .ac{fill:#FFFFFF}
     </style>
   </defs>
   <rect class="bg" x="0" y="0" width="64" height="64" rx="14"/>

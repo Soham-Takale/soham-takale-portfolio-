@@ -1,36 +1,36 @@
 ﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
   <defs>
     <style>
-      .bg{fill:#F1E6D5}
-      .ink{fill:#59432F}
-      .muted{fill:#7A6147}
-      .accent{fill:#98785A}
-      .line{stroke:#D8BFA0; stroke-width:1}
-      .soft{fill:#E7D6BE}
-      .robot{fill:#e14b3a}
-      .robotdk{fill:#a93a2f}
+      .bg{fill:#FFFFFF}
+      .ink{fill:#000000}
+      .muted{fill:#5A5A5A}
+      .accent{fill:#111111}
+      .line{stroke:#E0E0E0; stroke-width:1}
+      .soft{fill:#F0F0F0}
+      .robot{fill:#111111}
+      .robotdk{fill:#000000}
     </style>
   </defs>
   <rect class="bg" x="0" y="0" width="1200" height="630"/>
   <!-- top line -->
   <line class="line" x1="72" y1="88" x2="1128" y2="88"/>
   <rect class="accent" x="72" y="148" width="32" height="2"/>
-  <text x="118" y="154" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="4" fill="#7A6147">FOUNDER OF TEAMALUM / PUNE, INDIA</text>
+  <text x="118" y="154" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="4" fill="#5A5A5A">FOUNDER OF TEAMALUM / PUNE, INDIA</text>
 
-  <text x="72" y="280" font-family="Georgia, 'Times New Roman', serif" font-size="112" font-weight="700" letter-spacing="-3" fill="#59432F">Soham</text>
-  <text x="72" y="390" font-family="Georgia, 'Times New Roman', serif" font-size="112" font-weight="700" letter-spacing="-3" fill="#59432F">Arvind Takale</text>
-  <text x="845" y="390" font-family="Georgia, 'Times New Roman', serif" font-size="112" font-weight="700" fill="#98785A">.</text>
+  <text x="72" y="280" font-family="Georgia, 'Times New Roman', serif" font-size="112" font-weight="700" letter-spacing="-3" fill="#000000">Soham</text>
+  <text x="72" y="390" font-family="Georgia, 'Times New Roman', serif" font-size="112" font-weight="700" letter-spacing="-3" fill="#000000">Arvind Takale</text>
+  <text x="845" y="390" font-family="Georgia, 'Times New Roman', serif" font-size="112" font-weight="700" fill="#111111">.</text>
 
-  <text x="74" y="455" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#59432F">AI Developer  ·  Prompt Engineer  ·  Critical Thinker</text>
-  <text x="74" y="505" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#7A6147">Building practical AI products at TeamAlum</text>
+  <text x="74" y="455" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#000000">AI Developer  ·  Prompt Engineer  ·  Critical Thinker</text>
+  <text x="74" y="505" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#5A5A5A">Building practical AI products at TeamAlum</text>
 
   <!-- right card -->
-  <rect x="860" y="150" width="268" height="320" rx="6" fill="#FBF6EE" stroke="#D8BFA0"/>
-  <rect x="860" y="150" width="268" height="44" rx="6" fill="#E7D6BE"/>
+  <rect x="860" y="150" width="268" height="320" rx="6" fill="#FFFFFF" stroke="#E0E0E0"/>
+  <rect x="860" y="150" width="268" height="44" rx="6" fill="#F0F0F0"/>
   <line class="line" x1="860" y1="194" x2="1128" y2="194"/>
-  <circle cx="886" cy="172" r="4" fill="#98785A"/>
-  <text x="900" y="177" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#7A6147">robot_sim.exe</text>
-  <text x="1078" y="177" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" letter-spacing="2" fill="#98785A">LIVE</text>
+  <circle cx="886" cy="172" r="4" fill="#111111"/>
+  <text x="900" y="177" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#5A5A5A">robot_sim.exe</text>
+  <text x="1078" y="177" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" letter-spacing="2" fill="#111111">LIVE</text>
 
   <!-- pixel robot -->
   <g transform="translate(954 250) scale(3.2)">
@@ -46,7 +46,7 @@
     <rect class="robotdk" x="2" y="9" width="1" height="1"/><rect class="robotdk" x="3" y="9" width="1" height="1"/><rect class="robotdk" x="6" y="9" width="1" height="1"/><rect class="robotdk" x="7" y="9" width="1" height="1"/>
   </g>
   <line class="line" x1="900" y1="420" x2="1088" y2="420"/>
-  <text x="920" y="450" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#7A6147">a small red bot, always building</text>
+  <text x="920" y="450" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#5A5A5A">a small red bot, always building</text>
 
-  <text x="74" y="585" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#9C8163">soham-takale.github.io/soham-takale-portfolio-</text>
+  <text x="74" y="585" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#8A8A8A">soham-takale.github.io/soham-takale-portfolio-</text>
 </svg>
