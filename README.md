@@ -9,7 +9,7 @@ Personal portfolio website for **Soham Arvind Takale**, founder of [TeamAlum](ht
 This portfolio presents Soham's work, skills, and the TeamAlum projects he builds. It is designed to be simple, fast, and easy to read on both mobile and desktop.
 
 - **Name:** Soham Arvind Takale  
-- **Born:** 10 October 2009  
+  
 - **Based in:** Pune, Maharashtra, India  
 - **Role:** Founder of TeamAlum / AI Developer  
 - **Email:** [teamalumorg@gmail.com](mailto:teamalumorg@gmail.com)
